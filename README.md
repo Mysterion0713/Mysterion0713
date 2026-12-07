@@ -20,9 +20,17 @@ YoinkDL — портативна Windows-оболонка (PyWebView / WebView2)
 
 📦 Завантажити останній реліз
 
-📊 Статистика
+📊 Активність та статистика
 
 <p>
-<img src="https://github-readme-stats.vercel.app/api?username=Mysterion0713&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mysterion0713&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+<a href="https://github.com/Mysterion0713/YoinkDL/releases/latest">
+<img src="https://img.shields.io/github/v/release/Mysterion0713/YoinkDL?label=YoinkDL&style=flat-square&color=5865F2" alt="YoinkDL Release" />
+</a>
+<a href="https://github.com/Mysterion0713/YoinkDL/releases">
+<img src="https://img.shields.io/github/downloads/Mysterion0713/YoinkDL/total?label=%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C&style=flat-square&color=2ea44f" alt="Downloads" />
+</a>
+<a href="https://github.com/Mysterion0713/YoinkDL/stargazers">
+<img src="https://img.shields.io/github/stars/Mysterion0713/YoinkDL?label=Stars&style=flat-square&color=e3b341" alt="Stars" />
+</a>
+<img src="https://img.shields.io/github/last-commit/Mysterion0713/YoinkDL?label=%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%96%D0%B9%20%D0%BA%D0%BE%D0%BC%D1%96%D1%82&style=flat-square&color=8957e5" alt="Last Commit" />
 </p>
